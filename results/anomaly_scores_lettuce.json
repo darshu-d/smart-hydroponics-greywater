@@ -1,0 +1,26 @@
+{
+  "rules": {
+    "precision": 0.918,
+    "recall": 0.99,
+    "false_alarms": 17,
+    "rows": 8640,
+    "share_of_each_fault_flagged": {
+      "dht_dropout": 1.0,
+      "level_spike": 0.846,
+      "ph_offset": 1.0,
+      "tds_stuck": 1.0
+    }
+  },
+  "isolation_forest": {
+    "precision": 0.277,
+    "recall": 0.249,
+    "false_alarms": 125,
+    "rows": 8640,
+    "share_of_each_fault_flagged": {
+      "dht_dropout": 0.722,
+      "level_spike": 1.0,
+      "ph_offset": 0.188,
+      "tds_stuck": 0.0
+    }
+  }
+}

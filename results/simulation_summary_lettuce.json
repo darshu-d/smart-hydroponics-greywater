@@ -1,0 +1,53 @@
+{
+  "control": {
+    "crop": "lettuce",
+    "rows": 8640,
+    "ph_band": [
+      5.5,
+      6.5
+    ],
+    "ph_in_band_pct": 98.8,
+    "ph_mean": 6.3,
+    "tds_band_ppm": [
+      400,
+      600
+    ],
+    "tds_in_band_pct": 99.4,
+    "tds_mean_ppm": 479.9,
+    "reservoir_overflow_l": 0.0,
+    "max_filtered_ntu": 4.4,
+    "uv_on_while_refilling_pct": 100.0,
+    "circulation_pump_hours": 720.0,
+    "grow_light_hours": 225.5,
+    "refill_minutes": 93,
+    "fresh_valve_minutes": 0,
+    "nutrient_doses": 23,
+    "ph_down_doses": 42,
+    "ph_up_doses": 0,
+    "alarm_samples": {
+      "ph_jump": 36,
+      "air_temp_c": 36,
+      "humidity_pct": 36,
+      "level_glitch": 13
+    }
+  },
+  "water": {
+    "days": 30.0,
+    "greywater_produced_l": 239.8,
+    "greywater_reused_l": 93.0,
+    "fresh_water_l": 0.0,
+    "total_topup_l": 93.0,
+    "greywater_share_pct": 100.0,
+    "fresh_saved_vs_mains_l": 93.0,
+    "plant_uptake_l": 85.0,
+    "evaporation_l": 13.5,
+    "nutrient_concentrate_ml": 115.0,
+    "ph_down_ml": 42.0,
+    "ph_up_ml": 0.0,
+    "harvest_kg": 4.26,
+    "water_l_per_kg": 21.8,
+    "soil_baseline_l": 1065.0,
+    "water_saved_vs_soil_pct": 91.3,
+    "fresh_water_saved_vs_soil_pct": 100.0
+  }
+}
